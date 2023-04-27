@@ -1,7 +1,6 @@
 Aquesta pàgina s'utilitzara per definir la paleta de colors del joc de web.
 
 ### Hem escollit aquests colors per a la nostra pàgina:
-
 ***
 
 #663300<br>
