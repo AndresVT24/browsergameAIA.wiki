@@ -9,5 +9,9 @@ Body:<br>
 Contenedores:<br>
 ![imatge](https://user-images.githubusercontent.com/77338435/235692972-2ea9c5df-34e2-470d-8505-6e1925647da8.png)
 
+Login & Register:<br>
+![imatge](https://user-images.githubusercontent.com/77338435/235693309-89fdf9dc-ed40-4f8c-a30c-fdd7c22bd2c8.png)
+
+
 
 
