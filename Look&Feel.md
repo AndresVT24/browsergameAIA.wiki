@@ -12,6 +12,7 @@ Contenedores:<br>
 Login & Register:<br>
 ![imatge](https://user-images.githubusercontent.com/77338435/235693309-89fdf9dc-ed40-4f8c-a30c-fdd7c22bd2c8.png)
 
+Y a part dels colors hem afegit algunes imatges per donar ambientació al joc.
 
 
 
